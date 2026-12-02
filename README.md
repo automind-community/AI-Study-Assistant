@@ -144,7 +144,7 @@ python -B -m unittest discover -s tests -p test_conversations.py -v
 
 ## 📂 Project Structure
 
-For the API routes and data flows, see the [architecture guide](docs/ARCITECTURE.md).
+For the API routes and data flows, see the [architecture guide](docs/ARCHITECTURE.md).
 
 ```text
 AI-Study-Assistant/
@@ -154,7 +154,7 @@ AI-Study-Assistant/
 ├── chroma_db/                      # Created at runtime for vectors, metadata, and chat history
 ├── data/                           # Created on upload to store PDFs
 ├── docs/                           # Architecture and design documentation
-│   ├── ARCITECTURE.md              # System design and component interactions
+│   ├── ARCHITECTURE.md             # System design and component interactions
 │   ├── CHANGELOG.md                # Project changelog
 │   └── VERSIONNOTES.md             # Version release notes
 ├── src/
